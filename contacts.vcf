@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Vananh Le
+N:Le;Vananh;;;
+item1.EMAIL;TYPE=INTERNET:vananh.le@zoi.tech
+item1.X-ABLabel:
+item2.TEL:+84 783 5710 08
+item2.X-ABLabel:
+ORG:Zoi SGN
+TITLE:International Talent  Management & Change Manager
+item3.URL:https\://www.linkedin.com/in/anhlethivan/
+item3.X-ABLabel:PROFILE
+CATEGORIES:myContacts
+END:VCARD
