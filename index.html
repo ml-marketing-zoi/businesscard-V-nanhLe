@@ -45,19 +45,20 @@
             font-weight: 800;
             text-transform: uppercase;
             font-size: 2rem;
-            letter-spacing: 2px;
+            letter-spacing: 0px; /* Thu nhỏ khoảng cách chữ */
             margin: 0 0 5px 0;
             line-height: 1.2;
         }
 
         .job-title {
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 3px;
+            font-size: 0.95rem;
+            text-transform: none; /* Bỏ in hoa, chuyển về viết thường/bình thường */
+            letter-spacing: 0px; /* Thu nhỏ khoảng cách chữ */
             color: var(--zoi-turquoise);
             font-weight: 400;
             margin-bottom: 25px;
             display: block;
+            line-height: 1.4; /* Thêm khoảng cách giữa 2 dòng title cho đẹp */
         }
 
         .info-container {
@@ -118,9 +119,11 @@
     <div class="container">
         <img src="portrait.jpg" alt="Vananh Le" class="profile-img">
 
-        <h1>Vananh<br>Le</h1>
+        <!-- Tên trên 1 dòng -->
+        <h1>Vananh Le</h1>
         
-        <span class="job-title">International Talent Management & Change Manager</span>
+        <!-- Chức danh chia làm 2 dòng bằng thẻ <br> -->
+        <span class="job-title">International Talent Management <br>& Change Manager</span>
 
         <div class="info-container">
             <a href="mailto:vananh.le@zoi.tech" class="email-link">vananh.le@zoi.tech</a>
